@@ -1,4 +1,3 @@
-# CodeTalk
 Code Talk is a visual studio extension to make programming in Visual Studio more accessible. The plugin currently concentrates on three main aspects of Programming:
 1. Glanceability
 2. Real-Time Error information 
