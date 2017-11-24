@@ -7,7 +7,7 @@ Code Talk is a step to make programming IDEs more accessible. The plugin current
 CodeTalk is currently only available for Visual Studio running in windows. We are working very hard towards bringing it to more platforms and IDEs. Stay tuned.
 
 # Contribute
-To contribute to CodeTalk please visit the [[Contribution]] page.
+Please visit the [[Contribution]] page.
 
 # Features
 
