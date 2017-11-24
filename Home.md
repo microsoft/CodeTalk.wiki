@@ -6,7 +6,8 @@ Code Talk is a step to make programming IDEs more accessible. The plugin current
 
 CodeTalk is currently only available for Visual Studio running in windows. We are working very hard towards bringing it to more platforms and IDEs. Stay tuned.
 
-----------
+# Contribute
+To contribute to CodeTalk please visit the [[Contribution]] page.
 
 # Features
 
@@ -58,10 +59,5 @@ The continue breakpoint checkbox, if enabled, will not break when the talkpoint 
 Clicking the add talkpoint button will add the talkpoint to the code.
 
 **Note :** Currently only one talkpoint is supported per line. Multiple talkpoints per line is coming soon.
-
-----------
-
-# Contribute
-To contribute to CodeTalk please mail us at [codetalk@microsoft.com](mailto:codetalk@microsoft.com) for access. 
 
 ----------
