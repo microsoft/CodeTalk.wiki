@@ -4,7 +4,7 @@ This project has adopted the [Microsoft Open Source Code of Conduct](https://ope
 For more questions on contributing to CodeTalk, mail us at [codetalk@microsoft.com](mailto:codetalk@microsoft.com)
 
 # Major Contributors
-* Venkatesh Potluri ([@venkateshpotluri](https://github.com/venkateshpotluri))
-* Priyan Vaithilingam ([@priyanmuthu](https://github.com/priyanmuthu))
-* Suresh Parthasarathy ([@suiyengar](https://github.com/suiyengar))
-* Gopal Srinivasa ([@gopalrs](https://github.com/gopalrs))
+* [Venkatesh Potluri](https://venkateshpotluri.me) ([@venkateshpotluri](https://github.com/venkateshpotluri))
+* [Priyan Vaithilingam](https://priyan.info) ([@priyanmuthu](https://github.com/priyanmuthu))
+* [Suresh Parthasarathy](https://www.microsoft.com/en-us/research/people/supartha/) ([@suiyengar](https://github.com/suiyengar))
+* [Gopal Srinivasa](https://www.microsoft.com/en-us/research/people/gopalsr/) ([@gopalrs](https://github.com/gopalrs))
