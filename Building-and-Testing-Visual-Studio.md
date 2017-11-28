@@ -5,7 +5,7 @@ Note:
 While running, if you get an error reading "Could not start a class library", you need to edit the project Debug properties to the following:
 
 1. Go to Project Properties for the CodeTalk project.
-2. go to the Debug pane.
+2. Go to the Debug pane.
 3. In start action choose start external program and point it to devenv.exe (Visual studio application). This is found in \Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
 4. Add command line arguments as /rootSuffix Exp
 
