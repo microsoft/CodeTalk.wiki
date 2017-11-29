@@ -1,8 +1,8 @@
 ## CodeTalk for Visual Studio
-Download the C# code and build from Visual Studio. The code can be build and debugged from Visual Studio 2017 only. However the plugin can be installed in Visual Studio 2015 and 2017.
+Download the C# code and build from Visual Studio. The code can be built and debugged from Visual Studio 2017 only. However the plugin can be installed in Visual Studio 2015 and 2017.
 
 Note:
-While running, if you get an error reading "Could not start a class library", you need to edit the project Debug properties to the following:
+You should set CodeTalk as the startup project. While running the code, if you get an error reading "Could not start a class library", you need to edit the project Debug properties to the following:
 
 1. Go to Project Properties for the CodeTalk project.
 2. Go to the Debug pane.
