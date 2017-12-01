@@ -59,8 +59,8 @@ To add a talkpoint, press *CTRL + ~ , CTRL + B* and choose the type of talkpoint
 The continue breakpoint checkbox, if enabled, will not break when the talkpoint is hit and the execution resumes after audio. If unchecked, the execution breaks.
 Clicking the add talkpoint button will add the talkpoint to the code.
 
-**Notes:
-* ** Currently only one talkpoint is supported per line. support for Multiple talkpoints per line is coming soon.**
+**Notes:**
+* **Currently only one talkpoint is supported per line. support for Multiple talkpoints per line is coming soon.**
 * **Pressing Control + 1, Control + b on a line containing a TalkPoint will remove the TalkPoint on the line.**
 
 # Configuring CodeTalk
